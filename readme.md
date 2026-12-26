@@ -20,6 +20,7 @@ This have been my watchface for many years for my smart watches on Android Wear 
 This watch face do not need phone to be connected and sending datas. 
 This watch face require newer version of Wear OS. Tested on Google Pixel watch too.     
 
+![Lokmat](screenshot.png)
 ![My Watches](watches.jpg)
 ![My Pixel](pixel.jpg)
 ![My Watches](watches3-4.jpg)
